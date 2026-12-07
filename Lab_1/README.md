@@ -35,7 +35,8 @@
     *   `Assets/signal_spectrum_with_cut-off_angle_90.jpg`
 
 ![Сигналы с углами отсечки](Assets/signals_with_cutoff_angles.jpg)
-![Спектр сигнала с отсечкой 90 градусов](Assets/signal_spectrum with_cutoff_angle_90.jpg)
+
+![Спектр сигнала с отсечкой 90 градусов](Assets/signal_spectrum_with_cutoff_angle_90.jpg)
 
 ### Пилообразный сигнал
 Реализована функция расчета пилообразного сигнала (20 отсчетов на период). Выведены временная реализация и амплитудный спектр.
