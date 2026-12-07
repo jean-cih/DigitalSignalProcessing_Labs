@@ -25,6 +25,7 @@
     *   `Assets/signals_with_restrictions.jpg`
 
 ![Сравнение сигналов с ограничениями](Assets/signal_comparisons_with_restrictions.jpg)
+
 ![Сигналы с ограничениями](Assets/signals_with_restrictions.jpg)
 
 ### Гармонический сигнал с отсечкой
@@ -46,6 +47,7 @@
     *   `Assets/sawtooth_spectrum.png`
 
 ![Пилообразный сигнал](Assets/sawtooth_signal.jpg)
+
 ![Спектр пилообразного сигнала](Assets/sawtooth_spectrum.png)
 
 ---
