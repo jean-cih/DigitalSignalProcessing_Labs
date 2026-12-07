@@ -11,7 +11,9 @@
     *   `Assets/different_AM_signals.jpg`
 
 ![Несущий и модулирующий сигналы](Assets/AM_and_modulating_and_carrier_signals.jpg)
-![Спектр АМ-сигнала](Assets/AM_signal_and.jpg)
+
+![Спектр АМ-сигнала](Assets/spectrum_AM_signal.jpg)
+
 ![Различные АМ сигналы](Assets/different_AM_signals.jpg)
 
 ### Детектирование АМ-сигнала
@@ -31,8 +33,11 @@
     *   `Assets/DSB_SC_detection_by_synchronous_detector.jpg`
 
 ![АМ с подавленной несущей](Assets/AM_with_suppressed_carrier.jpg)
+
 ![Спектр АМ с подавленной несущей](Assets/AM_spectrum_with_suppressed_carrier.jpg)
+
 ![Сравнение спектров АМ и DSB-SC](Assets/comparison_spectra_different_types_AM.jpg)
+
 ![Детектирование DSB-SC](Assets/DSB_SC_detection_by_synchronous_detector.jpg)
 
 ### Однополосная модуляция (ОБП)
